@@ -1,6 +1,6 @@
 Como encender un bot de discord.js/javascript/node.js/
 necesitaremos descargar las herramientas necesarias para hacer funcionar nuestro bot
-#1.- una de ellas es [node.js] [haz click aqui para ir a la pagina]
+#1.- una de ellas es [node.js] [Haz click aqui] en caso de no ser redireccionado a la pagina (node.js)
 (https://nodejs.org/es/)
 (https://nodejs.org/)
 (https://nodejs.org/en/)
