@@ -11,4 +11,5 @@ Hay varias versiones una de ellas es LTS es una version recomendada para todos l
 y la version Actual, Current. es una de las versiones mas nuevas. ten en cuenta que estas versiones mas nuevas o antiguas no pueden contener las mismas que las demas.
 
 Descarga de Nodejs:
-Windows (LTS): https://nodejs.org/dist/v16.13.1/node-v16.13.1-x86.msi en caso de no funcionar ["haga click aqui"](https://nodejs.org/dist/v16.13.1/node-v16.13.1-x86.msi)
+Windows (LTS): https://nodejs.org/dist/v16.13.1/node-v16.13.1-x86.msi o ["haga click aqui"](https://nodejs.org/dist/v16.13.1/node-v16.13.1-x86.msi)
+Linux (LTS): https://nodejs.org/dist/v16.13.1/node-v16.13.1-linux-x64.tar.xz o ["haga click aqui"](https://nodejs.org/dist/v16.13.1/node-v16.13.1-linux-x64.tar.xz)
